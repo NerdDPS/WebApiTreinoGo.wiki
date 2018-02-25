@@ -1,1 +1,1 @@
-Welcome to the WebApiTreinoGo wiki!
+Projeto educacional WebApi RESTFul 

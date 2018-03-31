@@ -79,3 +79,4 @@ Dentro do ConfigureToken() fazemos a configuração do Token, de tal forma que f
             app.UseOAuthBearerAuthentication(new OAuthBearerAuthenticationOptions());            
         }`
 Feito tudo isso, é a hora de configurar o provider. É nele que faremos a leitura do request e aceitaremos a conexão ou não. Nesse ponto é o momento que podemos validar o usuário e senha se ele existe ou não, para retornar o Token  
+## Próximos passo? Configurar um framework ORM
